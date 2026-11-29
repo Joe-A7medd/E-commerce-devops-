@@ -1,0 +1,5 @@
+aws_region                 = "eu-central-1"
+ssh_key_name               = "your-existing-ec2-keypair"
+ssh_allowed_cidr           = "203.0.113.10/32"
+kubernetes_api_allowed_cidr = "203.0.113.10/32"
+db_password                = "replace-with-a-secret"
