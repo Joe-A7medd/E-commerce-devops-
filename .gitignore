@@ -1,0 +1,18 @@
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+
+# Local VM and infrastructure state
+.vagrant/
+terraform.tfstate
+terraform.tfstate.*
+.terraform/
+terraform.tfvars
+
+# Local Ansible inventory
+ansible/inventory.ini
